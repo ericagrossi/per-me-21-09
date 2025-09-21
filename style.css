@@ -1,0 +1,26 @@
+*{
+  font-family: "Karma", serif;
+}
+nav{
+    height: 10vh;
+}
+header{
+    height: 100vh;
+    background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.3)), url(./media/sfondo-titolo.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.titolo-custom{
+    font-size: 10vh;
+}
+.titoloarticolo{
+    font-weight: 600;
+}
+.img-custom{
+    width: 30vh;
+    height: auto;
+    max-height: 355px;
+}
+.list-custom{
+    list-style-type: none;
+}
